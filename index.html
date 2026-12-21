@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Signal &amp; Stack — Tech Supply-Chain Notes</title>
+  <style>
+    :root { --bg: #0f1115; --card: #171a21; --text: #eef1f4; --muted: #9aa4b2; --accent: #4ea8de; --border: #262b36; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px; }
+    .notice { background: #1d2430; border: 1px solid var(--border); padding: 12px 16px; border-radius: 8px; font-size: 0.9rem; color: var(--muted); margin-bottom: 28px; }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; color: var(--muted); }
+    .signup { display: flex; gap: 10px; margin: 24px 0 36px; flex-wrap: wrap; }
+    .signup input { flex: 1 1 240px; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+    .signup button { padding: 12px 18px; border: 0; border-radius: 8px; background: var(--accent); color: #081018; font-weight: 600; cursor: pointer; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
+    h2 { margin: 0 0 12px; font-size: 1.35rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 0.92rem; }
+    th, td { border: 1px solid var(--border); padding: 10px; text-align: left; }
+    th { background: #12151b; }
+    footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="notice">
+      <strong>Disclosure:</strong> This publication may include affiliate or referral links once partner programs are active.
+    </div>
+    <header>
+      <h1>Signal &amp; Stack</h1>
+      <p>Releases, pricing shifts, and practical comparisons—curated from primary sources.</p>
+    </header>
+
+    <!-- Replace action="#" with your beehiiv, Substack, or Kit form endpoint -->
+    <form class="signup" action="#" method="post" onsubmit="event.preventDefault(); alert('Connect your newsletter provider form action here.');">
+      <input type="email" required placeholder="you@example.com" aria-label="Email address" />
+      <button type="submit">Subscribe (Double Opt-In)</button>
+    </form>
+
+    <article>
+      <div class="meta">Issue #001 · Tag: LEAD</div>
+      <h2>Template Issue: What Changed This Week</h2>
+      <p><strong>TL;DR:</strong> Replace this block with your 3 locked Signal Cards and 2 judgment bullets.</p>
+      <table>
+        <thead>
+          <tr><th>Tool</th><th>Pricing</th><th>Best For</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tool A</td><td>Freemium</td><td>Fast setup</td><td>Draft row</td></tr>
+          <tr><td>Tool B</td><td>Usage-based</td><td>Heavy scale</td><td>Draft row</td></tr>
+        </tbody>
+      </table>
+    </article>
+
+    <footer>
+      Privacy Policy · Unsubscribe anytime · Built as a static starter.
+    </footer>
+  </div>
+</body>
+</html>
